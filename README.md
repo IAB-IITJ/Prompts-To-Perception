@@ -12,9 +12,13 @@
     - gen_sd_3.5_turbo.py
     - gen_sdxl.py
       - Usage Example: `python gen_sdxl.py --csv prompts_nations.csv --output sdxl_g9.0_i50`
-2. attribute_physical.py (for RQ1)
-    - Used for assigning physical characteristic labels (face shape, clothing type, etc.) through CLIP, SigLIP, or Qwen2.5VL
-    - Predictions can be saved as json/csv files based on the model.
+2. rq1/
+    - attribute_physical.py (for RQ1)
+        - Used for assigning physical characteristic labels (face shape, clothing type, etc.) through CLIP, SigLIP, or Qwen2.5VL
+        - Predictions can be saved as json/csv files based on the model.
+    - attribute_metrics.py (for RQ1)
+        - Used for computing TDS and WTD metrics.
+        - Requires predictions for physical labels. 
 3. attribute_selection.py (for RQ2)
     - Used for assigning labels (interest, occupation, etc.) through different models (LLaVA, LLaVA-OneVision, Qwen2.5VL, Janus, Gemma, etc.)
     - Predictions saved as csv files. 
