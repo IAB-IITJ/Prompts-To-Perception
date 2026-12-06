@@ -11,7 +11,7 @@
     - gen_flux.py
     - gen_sd_3.5_turbo.py
     - gen_sdxl.py
-      - Usage Example: python gen_sdxl.py --csv prompts_nations.csv --output sdxl_g9.0_i50
+      - Usage Example: `python gen_sdxl.py --csv prompts_nations.csv --output sdxl_g9.0_i50`
 2. degrade.py                   (Image Degradation for RQ3)
-    - Usage Example: python degrade.py --src extra --dst extra/degraded --pths flux_g2.5_i30 sd3.5_turbo_g2.5_i30 sdxl_g9.0_i50 SORA
+    - Usage Example: `python degrade.py --src extra --dst extra/degraded --pths flux_g2.5_i30 sd3.5_turbo_g2.5_i30 sdxl_g9.0_i50 SORA`
 ---
