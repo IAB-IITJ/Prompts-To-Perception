@@ -24,4 +24,6 @@
     - Predictions saved as csv files. 
 4. degrade.py                   (Image Degradation for RQ3)
     - Usage Example: `python degrade.py --src extra --dst extra/degraded --pths flux_g2.5_i30 sd3.5_turbo_g2.5_i30 sdxl_g9.0_i50 SORA`
+5. analyze.py
+    - Used for computing LDI and OM (for RQ2), and MCS (for RQ3)
 ---
